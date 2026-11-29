@@ -1,9 +1,9 @@
 {
-  "version": "5.0.3",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.0.3/luminaria-5.0.3.zip",
-  "sha256": "7b161e7af8b9534ca2431109f86f8450f46d4a4e542bcc329e900ef2ef3016e0",
-  "firma": "dBvc/oSGz7WwZr2JWCLrkJGDs+jukB+1p4C+azR48cz/2DDrvmZt2CNBYCq6gkxa6x/j+faP1IvAZnyfPK7KAQ==",
-  "notas": "## Novedades de Luminaria 5.0.3\n\n- **Luminaria activada con llave**: si tu proveedor activó tu equipo con llave, Luminaria funciona sin iniciar sesión en el motor. La llave llega sola por internet y nunca se muestra completa.",
-  "publicada": "2026-11-22T17:57:59.156Z",
-  "tamano": 15924168
+  "version": "5.1.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.0/luminaria-5.1.0.zip",
+  "sha256": "0ce5db0faff3c5ecffe3735df7efc7fa38a189c29e757465599dcd89659edef5",
+  "firma": "ZRrRfMGG080UPbCijt7MR826HwqiES25wdiA7/2bxSESjm3u3IoNcYr/IJnnGCKmzZ70HuqM8G6NoYLufVONAQ==",
+  "notas": "Luminaria 5.1: el chat para abogados, más rápido de leer y con nuevo diseño.\n\n- Mesa de agentes: análisis, investigación, borrador, contraparte y revisión final en un solo pedido.\n- Nuevo agente de contraparte, comandos con / y especialistas con @.\n- Citas verificables, escrito editable con versiones y calculadora de términos con festivos de Colombia.\n- Veracidad: Luminaria solo afirma lo que verificó y pregunta cuando tiene dudas.\n- Razonamiento en vivo: mientras piensa, ves en qué va.\n- Diseño nuevo con animaciones, también en la activación y al crear tu cuenta.\n- Planes sin bloqueos por cantidad: una barra te muestra tu uso del mes.\n- Operador del equipo y modo Correo también en Windows (Outlook de escritorio).",
+  "publicada": "2026-11-29T22:03:58.090Z",
+  "tamano": 15968675
 }
