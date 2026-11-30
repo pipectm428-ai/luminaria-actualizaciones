@@ -1,9 +1,9 @@
 {
-  "version": "5.1.1",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.1/luminaria-5.1.1.zip",
-  "sha256": "a9e7f5ebe8f51c471e27ff4577cf0a676bd055007facb1a52acbd16afebecaf1",
-  "firma": "Pr5WeaAcgU8kZMh4Rl5Jsu/m9VypCLOqWXFTtjx6yhXA4jTAjWdKl/WZ6xi6VlUia33f7zlQGoA+VgEbovN+DA==",
-  "notas": "Luminaria 5.1.1: conexión con tu proveedor y textos de bienvenida.\n\n- Luminaria se conecta con su proveedor cada 10 minutos mientras está abierta (antes cada 30).\n- El reporte de uso lleva ahora el nombre y el usuario de la cuenta titular y el modo en que está instalada. Sigue sin viajar el contenido de tus chats, escritos ni expedientes.\n- Pantalla de acceso con textos nuevos.",
-  "publicada": "2026-11-30T00:09:42.165Z",
-  "tamano": 15976615
+  "version": "5.1.2",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.2/luminaria-5.1.2.zip",
+  "sha256": "feff016901f520de73965cf6842368a4300528d4444dc68d445a95e58a97a494",
+  "firma": "ReJPYbGBotd6UibTK+4zpg/COlQiLqr0HQYz5uRDIc7IGWm0mHBswnwjRbCm42LcNxMLwGyECT6vu9iqgnSzBg==",
+  "notas": "Luminaria 5.1.2: acceso más cómodo y el modelo más completo en todas las respuestas.\n\n- La pantalla de acceso tiene «Ingresar» y «Registrarse».\n- «Mantener la sesión iniciada»: en tu equipo no vuelve a pedirte la contraseña durante 30 días.\n- Todas las respuestas usan ahora el modelo más completo, con la misma rapidez.\n- Los mensajes de chat tienen un tope al mes según tu plan; en «Planes y pago» ves cuántos te quedan.",
+  "publicada": "2026-11-30T16:13:38.753Z",
+  "tamano": 15978734
 }
