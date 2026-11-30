@@ -1,9 +1,9 @@
 {
-  "version": "5.1.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.0/luminaria-5.1.0.zip",
-  "sha256": "0ce5db0faff3c5ecffe3735df7efc7fa38a189c29e757465599dcd89659edef5",
-  "firma": "ZRrRfMGG080UPbCijt7MR826HwqiES25wdiA7/2bxSESjm3u3IoNcYr/IJnnGCKmzZ70HuqM8G6NoYLufVONAQ==",
-  "notas": "Luminaria 5.1: el chat para abogados, más rápido de leer y con nuevo diseño.\n\n- Mesa de agentes: análisis, investigación, borrador, contraparte y revisión final en un solo pedido.\n- Nuevo agente de contraparte, comandos con / y especialistas con @.\n- Citas verificables, escrito editable con versiones y calculadora de términos con festivos de Colombia.\n- Veracidad: Luminaria solo afirma lo que verificó y pregunta cuando tiene dudas.\n- Razonamiento en vivo: mientras piensa, ves en qué va.\n- Diseño nuevo con animaciones, también en la activación y al crear tu cuenta.\n- Planes sin bloqueos por cantidad: una barra te muestra tu uso del mes.\n- Operador del equipo y modo Correo también en Windows (Outlook de escritorio).",
-  "publicada": "2026-11-29T22:03:58.090Z",
-  "tamano": 15968675
+  "version": "5.1.1",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.1/luminaria-5.1.1.zip",
+  "sha256": "a9e7f5ebe8f51c471e27ff4577cf0a676bd055007facb1a52acbd16afebecaf1",
+  "firma": "Pr5WeaAcgU8kZMh4Rl5Jsu/m9VypCLOqWXFTtjx6yhXA4jTAjWdKl/WZ6xi6VlUia33f7zlQGoA+VgEbovN+DA==",
+  "notas": "Luminaria 5.1.1: conexión con tu proveedor y textos de bienvenida.\n\n- Luminaria se conecta con su proveedor cada 10 minutos mientras está abierta (antes cada 30).\n- El reporte de uso lleva ahora el nombre y el usuario de la cuenta titular y el modo en que está instalada. Sigue sin viajar el contenido de tus chats, escritos ni expedientes.\n- Pantalla de acceso con textos nuevos.",
+  "publicada": "2026-11-30T00:09:42.165Z",
+  "tamano": 15976615
 }
