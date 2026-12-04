@@ -1,9 +1,9 @@
 {
-  "version": "5.4.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.4.0/luminaria-5.4.0.zip",
-  "sha256": "458a1fc957cf291b8ce6348269eed2ef19fbd26406e3b07a919cc669c6c73a0c",
-  "firma": "FFMddSL+Z5J6mXrr8l5u5slXNzSkE9ONawaAHdLVGdFoWZkcSDHlG2kNCjoIcAr9kpTZaRm9e+oWgKQmx5f3Dg==",
-  "notas": "Luminaria 5.4.0: tu plan decide el modelo y documentos Word más profesionales.\n\n- Con el plan Pro trabajas con el modelo Pro; con Pro Max, con el modelo Pro Max, el más potente de Luminaria, con más capacidad de uso.\n- Tu uso del día se ve como un círculo junto a los días de tu plan y se renueva cada medianoche.\n- El Word trae solo el escrito: las recomendaciones, notas y preguntas se quedan en el chat.\n- Documentos con interlineado 1,5, destinatario y referencia ordenados y citas largas sangradas. Puedes cambiar el interlineado en Ajustes.",
-  "publicada": "2026-12-04T22:56:16.755Z",
-  "tamano": 16005261
+  "version": "5.4.1",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.4.1/luminaria-5.4.1.zip",
+  "sha256": "3f1aef427550835eb6e2208535b00b190b59f739357cbb970e26789ff918e538",
+  "firma": "ZnK9Lc41hLd87lw++HjLb/rk0EFKNNp4ObfVCFfXnly1V5Kyx/mzxvYSqfVlUI0wkpzG8S+XXmV4guLHVa8IAQ==",
+  "notas": "Luminaria 5.4.1: arreglo para Windows.\n\n- En Windows, algunos asistentes no podían responder y aparecía el error «spawn ENAMETOOLONG». Ya quedó resuelto.\n- En Windows se incluye «Desinstalar Luminaria.cmd» para quitar Luminaria del computador; antes guarda una copia de tus datos en Documentos.",
+  "publicada": "2026-12-04T23:29:40.753Z",
+  "tamano": 16012074
 }
