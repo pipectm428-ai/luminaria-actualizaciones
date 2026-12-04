@@ -1,9 +1,9 @@
 {
-  "version": "5.1.4",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.4/luminaria-5.1.4.zip",
-  "sha256": "b57b759aefeaaa998736ecb2b9906dcdded1461ed0e42c879a365278b1f35ad9",
-  "firma": "yrWRKmrziZq/nbqlIx7a8V6CVKJ368JyE/17YCXyEM68d+sK/VqsrnzccQAjN/CNOpl5XEaDe64/hZSSxPilAw==",
-  "notas": "Luminaria 5.1.4: un chat más sobrio y tus días a la vista.\n\n- Arriba del chat ves cuántos días le quedan a tu plan y cuántos mensajes te quedan este mes. Con pocos días se marca en naranja; al hacer clic abre «Planes y pago».\n- El chat tiene un aspecto más sobrio y profesional: menos adornos, colores neutros y lectura más limpia.\n- La Mesa de agentes muestra sus cinco etapas numeradas, con su estado, su tiempo y una barra de avance.",
-  "publicada": "2026-12-04T16:28:39.483Z",
-  "tamano": 15982259
+  "version": "5.1.5",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.5/luminaria-5.1.5.zip",
+  "sha256": "afbb8a15ab6487d27cd8f7d2b96912c09bc6d12afdf0d6a553a6a0a343273afc",
+  "firma": "3+F8NvTTp9aUGQCd31B7zob8HCb9UB0LEwO5kJho3NSk/TBVLYK6iPRwb4t8Ht4BotaCwLSq5XmCPg7B16p0Cg==",
+  "notas": "Luminaria 5.1.5: promoción de diciembre, elegir tu plan y chats más fáciles de ordenar.\n\n- Promoción de diciembre: Luminaria Pro Max a $360.000 al mes (precio normal $416.000) hasta el 31 de diciembre. El plan anual queda en $3.600.000.\n- Al pagar puedes elegir Pro o Pro Max. Si estás en Pro Max y pasas a Pro, sigues con Pro Max hasta el último día que pagaste y luego pasas a Pro: no pierdes días.\n- Cada conversación y cada proyecto tienen un botón «⋯» para fijar, renombrar, archivar o eliminar.\n- La pantalla de nuevo chat es más ordenada y limpia.",
+  "publicada": "2026-12-04T18:15:19.238Z",
+  "tamano": 15986963
 }
