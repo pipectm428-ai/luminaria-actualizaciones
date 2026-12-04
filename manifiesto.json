@@ -1,9 +1,9 @@
 {
-  "version": "5.1.3",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.3/luminaria-5.1.3.zip",
-  "sha256": "14648194b2618a4b3fa7b8f15fe7e9345579d31ec72c59af349ce531c1e3a33a",
-  "firma": "iSE8dgklobY7fT3baLfLvZ1NCQqlm4gf6md94QflsqYWmqRGfMqXfI/AG+5H7FwZOFoq4o5JW0B2EwWmUe2aBQ==",
-  "notas": "Luminaria 5.1.3: ves cuántos días te quedan.\n\n- En «Planes y pago» ves cuántos días le quedan a tu plan pagado. Con 7 días o menos se marca en naranja y, al abrir Luminaria, te recuerda renovar.\n- La barra de mensajes de chat dice cuándo vuelve a cero y cuántos días faltan.\n- Arreglo: la etiqueta del tope de mensajes ya no se sale de la tarjeta.",
-  "publicada": "2026-12-04T15:32:00.453Z",
-  "tamano": 15979555
+  "version": "5.1.4",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.4/luminaria-5.1.4.zip",
+  "sha256": "b57b759aefeaaa998736ecb2b9906dcdded1461ed0e42c879a365278b1f35ad9",
+  "firma": "yrWRKmrziZq/nbqlIx7a8V6CVKJ368JyE/17YCXyEM68d+sK/VqsrnzccQAjN/CNOpl5XEaDe64/hZSSxPilAw==",
+  "notas": "Luminaria 5.1.4: un chat más sobrio y tus días a la vista.\n\n- Arriba del chat ves cuántos días le quedan a tu plan y cuántos mensajes te quedan este mes. Con pocos días se marca en naranja; al hacer clic abre «Planes y pago».\n- El chat tiene un aspecto más sobrio y profesional: menos adornos, colores neutros y lectura más limpia.\n- La Mesa de agentes muestra sus cinco etapas numeradas, con su estado, su tiempo y una barra de avance.",
+  "publicada": "2026-12-04T16:28:39.483Z",
+  "tamano": 15982259
 }
