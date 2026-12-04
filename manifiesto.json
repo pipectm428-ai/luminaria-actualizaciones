@@ -1,9 +1,9 @@
 {
-  "version": "5.3.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.3.0/luminaria-5.3.0.zip",
-  "sha256": "781b211215f1d0a9a7e3e2786d6d1689ddd6ae4c66adacba61c0a2ba5548e92a",
-  "firma": "EVXIcXjN6RV3vT3rTTdNQZOpJBvUrC2psQseDJ2ZpccV8WsHZrvmMHjI5U7GN6Lh/d4Ia0enqbSDHw9N5EicAA==",
-  "notas": "Luminaria 5.3.0: tu cuenta queda guardada en el control central de Luminaria.\n\n- Tu cuenta y tu contraseña quedan guardadas de forma segura en el control central de Luminaria (la contraseña nunca se guarda en claro). Entras con la misma contraseña de siempre: no tienes que hacer nada.\n- Si olvidas la contraseña o reinstalas Luminaria, tu proveedor puede ayudarte desde su panel.\n- Para entrar, Luminaria necesita internet; si no hay conexión, te lo dice con claridad. Las sesiones que ya tienes abiertas siguen funcionando.\n- Mensajes más claros cuando el motor de Luminaria no puede responder (límite de uso, sesión, sin internet).\n- La ventana de plan vencido dice la fecha en que venció y marca tu plan.\n- Mejor vista en el celular (Ajustes, chat y lista de conversaciones) y mejoras de seguridad.",
-  "publicada": "2026-12-04T22:32:13.071Z",
-  "tamano": 16001649
+  "version": "5.4.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.4.0/luminaria-5.4.0.zip",
+  "sha256": "458a1fc957cf291b8ce6348269eed2ef19fbd26406e3b07a919cc669c6c73a0c",
+  "firma": "FFMddSL+Z5J6mXrr8l5u5slXNzSkE9ONawaAHdLVGdFoWZkcSDHlG2kNCjoIcAr9kpTZaRm9e+oWgKQmx5f3Dg==",
+  "notas": "Luminaria 5.4.0: tu plan decide el modelo y documentos Word más profesionales.\n\n- Con el plan Pro trabajas con el modelo Pro; con Pro Max, con el modelo Pro Max, el más potente de Luminaria, con más capacidad de uso.\n- Tu uso del día se ve como un círculo junto a los días de tu plan y se renueva cada medianoche.\n- El Word trae solo el escrito: las recomendaciones, notas y preguntas se quedan en el chat.\n- Documentos con interlineado 1,5, destinatario y referencia ordenados y citas largas sangradas. Puedes cambiar el interlineado en Ajustes.",
+  "publicada": "2026-12-04T22:56:16.755Z",
+  "tamano": 16005261
 }
