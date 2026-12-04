@@ -1,9 +1,9 @@
 {
-  "version": "5.1.6",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.1.6/luminaria-5.1.6.zip",
-  "sha256": "47e9e76857083ed4250dfb2e48769fe56c292e68fce9a62fba8cdb8b04412f2a",
-  "firma": "Aneo6YvfNCM6+rRF8gwm5rMJ7KaFLr8hrIzxIY8Cnp5WFwwkeHvFuWiroctaJ3WWwbtyAWeiZfs4Rb7w6MHrCA==",
-  "notas": "Luminaria 5.1.6: el uso del mes se ve como un círculo.\n\n- En el chat, junto a los días de tu plan, un círculo muestra cuánto has usado este mes, sin cifras.\n- Las opciones de plan en la ventana de pago tienen su borde visible.",
-  "publicada": "2026-12-04T18:35:28.178Z",
-  "tamano": 15987285
+  "version": "5.3.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.3.0/luminaria-5.3.0.zip",
+  "sha256": "781b211215f1d0a9a7e3e2786d6d1689ddd6ae4c66adacba61c0a2ba5548e92a",
+  "firma": "EVXIcXjN6RV3vT3rTTdNQZOpJBvUrC2psQseDJ2ZpccV8WsHZrvmMHjI5U7GN6Lh/d4Ia0enqbSDHw9N5EicAA==",
+  "notas": "Luminaria 5.3.0: tu cuenta queda guardada en el control central de Luminaria.\n\n- Tu cuenta y tu contraseña quedan guardadas de forma segura en el control central de Luminaria (la contraseña nunca se guarda en claro). Entras con la misma contraseña de siempre: no tienes que hacer nada.\n- Si olvidas la contraseña o reinstalas Luminaria, tu proveedor puede ayudarte desde su panel.\n- Para entrar, Luminaria necesita internet; si no hay conexión, te lo dice con claridad. Las sesiones que ya tienes abiertas siguen funcionando.\n- Mensajes más claros cuando el motor de Luminaria no puede responder (límite de uso, sesión, sin internet).\n- La ventana de plan vencido dice la fecha en que venció y marca tu plan.\n- Mejor vista en el celular (Ajustes, chat y lista de conversaciones) y mejoras de seguridad.",
+  "publicada": "2026-12-04T22:32:13.071Z",
+  "tamano": 16001649
 }
