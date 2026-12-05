@@ -1,9 +1,9 @@
 {
-  "version": "5.4.1",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.4.1/luminaria-5.4.1.zip",
-  "sha256": "3f1aef427550835eb6e2208535b00b190b59f739357cbb970e26789ff918e538",
-  "firma": "ZnK9Lc41hLd87lw++HjLb/rk0EFKNNp4ObfVCFfXnly1V5Kyx/mzxvYSqfVlUI0wkpzG8S+XXmV4guLHVa8IAQ==",
-  "notas": "Luminaria 5.4.1: arreglo para Windows.\n\n- En Windows, algunos asistentes no podían responder y aparecía el error «spawn ENAMETOOLONG». Ya quedó resuelto.\n- En Windows se incluye «Desinstalar Luminaria.cmd» para quitar Luminaria del computador; antes guarda una copia de tus datos en Documentos.",
-  "publicada": "2026-12-04T23:29:40.753Z",
-  "tamano": 16012074
+  "version": "5.5.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.5.0/luminaria-5.5.0.zip",
+  "sha256": "dec18e33a806a99e588034116e7c8ded304f076384afbed7e0726430567c313a",
+  "firma": "eUIFxtD1ZPhQZeGZk6V+mTMAoTFu013OgNNsx9meOq/tdDAUWcWrg2toYiSKUg2o2E2FxWY2kCLVcaMCJJ3bBw==",
+  "notas": "Versión 5.5.0\n\n- Ya no hace falta código de licencia: instalas Luminaria, creas tu cuenta y entras. Luminaria se activa al pagar tu plan con Mercado Pago o cuando tu proveedor activa tu equipo.\n- Las actualizaciones pueden llegar más rápido: tu proveedor puede pedir que Luminaria se actualice. Se descarga, se verifica y se instala sola cuando no tengas un chat o una tarea en curso.\n- Mensajes más claros si reinstalas Luminaria en el mismo computador sin tus datos.",
+  "publicada": "2026-12-05T02:47:38.913Z",
+  "tamano": 16010722
 }
