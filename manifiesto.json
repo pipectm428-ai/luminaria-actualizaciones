@@ -1,9 +1,9 @@
 {
-  "version": "5.6.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.6.0/luminaria-5.6.0.zip",
-  "sha256": "577ed6253c3e9c70cb1606aab46eba650ad19eee252d2ac5d3366a95a91a8515",
-  "firma": "S2p5aC15BU2z5nygZ01UZwarygMjNv9EWrN7tkNn+WqFvJMOnHSdh88m3Du+FUry3972+/8nYMK3if6l5bf/BQ==",
-  "notas": "Luminaria mejora con tus correcciones: hace un repaso y saca reglas para los escritos que siguen. Botones «Me sirvió» y «No me sirvió». Voz para dictar y conversar. Escritos con menos corchetes y espacios en blanco. Arreglos visuales en el menú, el chat y el celular.",
-  "publicada": "2026-12-22T02:40:48.713Z",
-  "tamano": 16164406
+  "version": "5.8.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.8.0/luminaria-5.8.0.zip",
+  "sha256": "da60effe5341cabbf71e395d1028f5eb7b17cab7eee350c2caec409ed8ff4742",
+  "firma": "vto4MQNGUAVYlJaZrbKr6SLAtgcSPIBLYKiTkOpnEn/K5iKHoJGc3ZKGB3m4R2nqkq7vbkt3+eXPOodJGy/9Ag==",
+  "notas": "Si adjuntas un modelo en Word y pides trabajar sobre él, Luminaria edita tu propio archivo: conserva encabezados, pies, logos, marca de agua, tablas y letra, y cambia solo el contenido. También avisa si queda algún dato del caso anterior. Para conservar el formato, el modelo tiene que estar en Word (.docx).",
+  "publicada": "2026-12-22T03:19:20.459Z",
+  "tamano": 16191187
 }
