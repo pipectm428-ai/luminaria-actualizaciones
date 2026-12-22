@@ -1,9 +1,9 @@
 {
-  "version": "5.5.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.5.0/luminaria-5.5.0.zip",
-  "sha256": "dec18e33a806a99e588034116e7c8ded304f076384afbed7e0726430567c313a",
-  "firma": "eUIFxtD1ZPhQZeGZk6V+mTMAoTFu013OgNNsx9meOq/tdDAUWcWrg2toYiSKUg2o2E2FxWY2kCLVcaMCJJ3bBw==",
-  "notas": "Versión 5.5.0\n\n- Ya no hace falta código de licencia: instalas Luminaria, creas tu cuenta y entras. Luminaria se activa al pagar tu plan con Mercado Pago o cuando tu proveedor activa tu equipo.\n- Las actualizaciones pueden llegar más rápido: tu proveedor puede pedir que Luminaria se actualice. Se descarga, se verifica y se instala sola cuando no tengas un chat o una tarea en curso.\n- Mensajes más claros si reinstalas Luminaria en el mismo computador sin tus datos.",
-  "publicada": "2026-12-05T02:47:38.913Z",
-  "tamano": 16010722
+  "version": "5.6.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.6.0/luminaria-5.6.0.zip",
+  "sha256": "577ed6253c3e9c70cb1606aab46eba650ad19eee252d2ac5d3366a95a91a8515",
+  "firma": "S2p5aC15BU2z5nygZ01UZwarygMjNv9EWrN7tkNn+WqFvJMOnHSdh88m3Du+FUry3972+/8nYMK3if6l5bf/BQ==",
+  "notas": "Luminaria mejora con tus correcciones: hace un repaso y saca reglas para los escritos que siguen. Botones «Me sirvió» y «No me sirvió». Voz para dictar y conversar. Escritos con menos corchetes y espacios en blanco. Arreglos visuales en el menú, el chat y el celular.",
+  "publicada": "2026-12-22T02:40:48.713Z",
+  "tamano": 16164406
 }
