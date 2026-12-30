@@ -1,9 +1,9 @@
 {
-  "version": "5.8.0",
-  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.8.0/luminaria-5.8.0.zip",
-  "sha256": "da60effe5341cabbf71e395d1028f5eb7b17cab7eee350c2caec409ed8ff4742",
-  "firma": "vto4MQNGUAVYlJaZrbKr6SLAtgcSPIBLYKiTkOpnEn/K5iKHoJGc3ZKGB3m4R2nqkq7vbkt3+eXPOodJGy/9Ag==",
-  "notas": "Si adjuntas un modelo en Word y pides trabajar sobre él, Luminaria edita tu propio archivo: conserva encabezados, pies, logos, marca de agua, tablas y letra, y cambia solo el contenido. También avisa si queda algún dato del caso anterior. Para conservar el formato, el modelo tiene que estar en Word (.docx).",
-  "publicada": "2026-12-22T03:19:20.459Z",
-  "tamano": 16191187
+  "version": "5.10.0",
+  "url": "https://github.com/pipectm428-ai/luminaria-actualizaciones/releases/download/v5.10.0/luminaria-5.10.0.zip",
+  "sha256": "d556a4787a38dbf5f7fb96410619ddedff02e6d9334b7960e6d357b20ff15f21",
+  "firma": "Zl7qRSlYBnL8NbU6EN039wnFjXXuK9iN5JhccxZG4ATXnpm1Ck26lgsrq1D8PCBo8igMXrHv+LOX6FukFUGMAA==",
+  "notas": "Aviso de seguridad: el administrador de Luminaria puede revisar el texto de los pedidos que le haces al asistente. No se envían tus documentos, los adjuntos ni las respuestas. Lo verás indicado bajo el chat y en Ajustes › Reporte de uso. Además, el plan Pro se describe ahora como el plan para quien la usa poco.",
+  "publicada": "2026-12-30T01:53:54.644Z",
+  "tamano": 16198423
 }
